@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 630" width="1000" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Docker Sandboxes: local microVM pattern</title><desc id="desc">Each sandbox contains an agent, optional workload containers, private Docker Engine and independent guest kernel. Host integrations are explicit.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#b9c8db"/></marker></defs>
+<rect x="0" y="0" width="1000" height="630" rx="16" fill="#0e1726" stroke="#0e1726" stroke-width="0"/>
+<text x="500.0" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#f1f5f9">Docker Sandboxes: local microVM pattern</text>
+<rect x="30" y="65" width="940" height="518" rx="12" fill="#101c2d" stroke="#53677f" stroke-width="1.5"/>
+<text x="500" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#b9c8db">HOST SYSTEM</text>
+<rect x="55" y="113" width="430" height="315" rx="12" fill="#142638" stroke="#75d9ae" stroke-width="2"/>
+<text x="270" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#75d9ae">Sandbox 1  |  microVM</text>
+<rect x="70" y="158" width="400" height="48" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="270.0" y="188.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">AI agent</text>
+<rect x="70" y="218" width="400" height="48" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="270.0" y="248.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Workload containers</text>
+<rect x="70" y="278" width="400" height="48" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="270.0" y="308.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Private Docker Engine</text>
+<rect x="70" y="338" width="400" height="48" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="270.0" y="368.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Independent guest kernel</text>
+<rect x="515" y="113" width="430" height="315" rx="12" fill="#142638" stroke="#75d9ae" stroke-width="2"/>
+<text x="730" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#75d9ae">Sandbox 2  |  microVM</text>
+<rect x="530" y="158" width="400" height="48" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="730.0" y="188.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">AI agent</text>
+<rect x="530" y="218" width="400" height="48" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="730.0" y="248.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Workload containers</text>
+<rect x="530" y="278" width="400" height="48" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="730.0" y="308.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Private Docker Engine</text>
+<rect x="530" y="338" width="400" height="48" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="730.0" y="368.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Independent guest kernel</text>
+<rect x="55" y="447" width="890" height="52" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="500.0" y="479.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Virtual machine monitor / hardware-assisted boundary</text>
+<rect x="55" y="515" width="890" height="44" rx="12" fill="#152238" stroke="#f3c477" stroke-width="1.5"/>
+<text x="500.0" y="543.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Host OS, explicit brokers and optional workspace sharing</text>
+<text x="500" y="609" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Conceptual local topology, not a Docker product screenshot.</text>
+</svg>

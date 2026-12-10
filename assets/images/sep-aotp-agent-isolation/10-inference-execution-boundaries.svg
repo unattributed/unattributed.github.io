@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1010" role="img" aria-labelledby="title desc">
+<title id="title">Separation of architectural responsibilities</title>
+<desc id="desc">AOTP uses LangChain, LangGraph, Deep Agents and the Campaign Context Engine. Its private inference API connects to vLLM on the selected accelerator cluster. Its validated execution interface connects to SEP, which manages engagement authority, KVM and Docker workloads, operations and evidence. The inference service does not hold execution authority.</desc>
+<rect width="1120" height="1010" rx="16" fill="#0c1523"/>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#a5b7cc"/></marker></defs>
+<text x="560" y="44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="700" fill="#e6edf6">Separation of architectural responsibilities</text>
+<rect x="30" y="70" width="1060" height="290" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.8"/>
+<text x="560" y="108" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="700" fill="#e6edf6">AOTP | Agentic intelligence</text>
+<rect x="55" y="130" width="495" height="66" rx="9" fill="#244052" stroke="#52769b" stroke-width="1.8"/>
+<text x="302.5" y="171" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">LangChain</text>
+<rect x="570" y="130" width="495" height="66" rx="9" fill="#244052" stroke="#52769b" stroke-width="1.8"/>
+<text x="817.5" y="171" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">LangGraph</text>
+<rect x="55" y="212" width="495" height="66" rx="9" fill="#244052" stroke="#52769b" stroke-width="1.8"/>
+<text x="302.5" y="253" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">Deep Agents</text>
+<rect x="570" y="212" width="495" height="66" rx="9" fill="#244052" stroke="#52769b" stroke-width="1.8"/>
+<text x="817.5" y="253" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">Campaign Context Engine</text>
+<text x="560" y="327" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" fill="#b4c8dc">Reasoning, planning, state and delegation</text>
+<path d="M285 360 V448" stroke="#a5b7cc" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="50" y="385" width="470" height="34" rx="4" fill="#0c1523" stroke="#0c1523" stroke-width="1.8"/>
+<text x="285" y="409" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#b4c8dc">Private inference API</text>
+<path d="M835 360 V448" stroke="#a5b7cc" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<rect x="600" y="385" width="470" height="34" rx="4" fill="#0c1523" stroke="#0c1523" stroke-width="1.8"/>
+<text x="835" y="409" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#b4c8dc">Validated execution interface</text>
+<rect x="30" y="448" width="510" height="470" rx="9" fill="#12382f" stroke="#56cbb5" stroke-width="1.8"/>
+<text x="285" y="491" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="31" font-weight="700" fill="#e6edf6">Inference plane</text>
+<rect x="50" y="516" width="470" height="58" rx="7" fill="#205044" stroke="#56cbb5" stroke-width="1.8"/>
+<text x="285" y="553" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">vLLM</text>
+<rect x="50" y="588" width="470" height="58" rx="7" fill="#205044" stroke="#56cbb5" stroke-width="1.8"/>
+<text x="285" y="625" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">ROCm / RCCL</text>
+<rect x="50" y="660" width="470" height="58" rx="7" fill="#205044" stroke="#56cbb5" stroke-width="1.8"/>
+<text x="285" y="697" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">25GbE RDMA fabric</text>
+<rect x="50" y="732" width="470" height="58" rx="7" fill="#205044" stroke="#56cbb5" stroke-width="1.8"/>
+<text x="285" y="769" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">Strix Halo cluster</text>
+<text x="285" y="844" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400" fill="#b4c8dc">Processes model tokens</text>
+<text x="285" y="878" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#b4c8dc">Returns structured model responses</text>
+<rect x="580" y="448" width="510" height="470" rx="9" fill="#173343" stroke="#58a1bc" stroke-width="1.8"/>
+<text x="835" y="491" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="31" font-weight="700" fill="#e6edf6">Execution plane</text>
+<rect x="600" y="516" width="470" height="58" rx="7" fill="#244052" stroke="#58a1bc" stroke-width="1.8"/>
+<text x="835" y="553" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">SEP</text>
+<rect x="600" y="588" width="470" height="58" rx="7" fill="#244052" stroke="#58a1bc" stroke-width="1.8"/>
+<text x="835" y="625" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">Engagement authority</text>
+<rect x="600" y="660" width="470" height="58" rx="7" fill="#244052" stroke="#58a1bc" stroke-width="1.8"/>
+<text x="835" y="697" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">KVM / Docker</text>
+<rect x="600" y="732" width="470" height="58" rx="7" fill="#244052" stroke="#58a1bc" stroke-width="1.8"/>
+<text x="835" y="769" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600" fill="#e6edf6">Execution and evidence</text>
+<text x="835" y="844" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400" fill="#b4c8dc">Performs authorized operations</text>
+<text x="835" y="878" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#b4c8dc">Returns verified evidence</text>
+<text x="560" y="956" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#b4c8dc">Independent intelligence and execution boundaries</text>
+<text x="560" y="985" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#b4c8dc">Inference topology shown: Thailand Strix Halo reference architecture</text>
+</svg>

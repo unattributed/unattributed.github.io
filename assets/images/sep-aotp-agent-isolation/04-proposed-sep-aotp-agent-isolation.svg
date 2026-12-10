@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1000" width="1120" height="1000" role="img" aria-labelledby="title desc">
+<title id="title">Proposed SEP + AOTP: individual agent isolation</title><desc id="desc">Trusted control plane and inference service above two separately policy-isolated engagement zones. Each has an authority broker, agent VMs and persistent SEP services. Sibling KVM guests share a hypervisor but not a guest kernel. Only mediated logical connections are shown.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#b9c8db"/></marker></defs>
+<rect x="0" y="0" width="1120" height="1000" rx="16" fill="#0e1726" stroke="#0e1726" stroke-width="0"/>
+<text x="560.0" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#f1f5f9">Proposed SEP + AOTP: individual agent isolation</text>
+<rect x="35" y="65" width="1050" height="150" rx="12" fill="#142638" stroke="#72b7fa" stroke-width="2"/>
+<text x="560" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#72b7fa">TRUSTED SERVICE AND CONTROL PLANE</text>
+<rect x="58" y="111" width="490" height="77" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="303.0" y="143.96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">AOTP | LC / LG / Deep Agents</text>
+<text x="303.0" y="167.96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Context Engine | scoped task lifecycle</text>
+<rect x="572" y="111" width="490" height="77" rx="12" fill="#152238" stroke="#f3c477" stroke-width="1.5"/>
+<text x="817.0" y="143.96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">vLLM gateway / Strix Halo fabric</text>
+<text x="817.0" y="167.96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Tenant-aware routing and quotas</text>
+<polyline points="548,149 572,149" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="300,215 300,260" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="820,215 820,260" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="560" y="240" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Policy-controlled service paths</text>
+<rect x="35" y="260" width="510" height="564" rx="12" fill="#101f30" stroke="#75d9ae" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="290" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#75d9ae">ENGAGEMENT A  |  policy zone</text>
+<rect x="55" y="311" width="470" height="64" rx="12" fill="#152238" stroke="#f3c477" stroke-width="1.5"/>
+<text x="290.0" y="337.78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">Scoped service / execution broker</text>
+<text x="290.0" y="359.78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#f1f5f9">Authority, network and session checks</text>
+<rect x="55" y="405" width="225" height="142" rx="12" fill="#182b40" stroke="#72b7fa" stroke-width="2"/>
+<text x="167.5" y="436" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#72b7fa">Agent VM 1</text>
+<text x="167.5" y="466" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#f1f5f9">Task + tools</text>
+<text x="167.5" y="490" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Optional Docker</text>
+<text x="167.5" y="519" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#75d9ae">Private guest kernel</text>
+<polyline points="167,375 167,405" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="300" y="405" width="225" height="142" rx="12" fill="#182b40" stroke="#72b7fa" stroke-width="2"/>
+<text x="412.5" y="436" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#72b7fa">Agent VM 2</text>
+<text x="412.5" y="466" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#f1f5f9">Task + tools</text>
+<text x="412.5" y="490" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Optional Docker</text>
+<text x="412.5" y="519" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#75d9ae">Private guest kernel</text>
+<polyline points="412,375 412,405" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="290,375 290,577" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="577" width="470" height="106" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="290.0" y="612.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Persistent SEP service VM</text>
+<text x="290.0" y="636.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">ZAP / HTTP2ZAP / state</text>
+<text x="290.0" y="660.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Protected engagement context</text>
+<polyline points="290,683 290,711" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="711" width="470" height="87" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="290.0" y="749.12" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Durable engagement evidence</text>
+<text x="290.0" y="772.12" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#f1f5f9">Independent of disposable agents</text>
+<rect x="575" y="260" width="510" height="564" rx="12" fill="#101f30" stroke="#75d9ae" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="830" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#75d9ae">ENGAGEMENT B  |  policy zone</text>
+<rect x="595" y="311" width="470" height="64" rx="12" fill="#152238" stroke="#f3c477" stroke-width="1.5"/>
+<text x="830.0" y="337.78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">Scoped service / execution broker</text>
+<text x="830.0" y="359.78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#f1f5f9">Authority, network and session checks</text>
+<rect x="595" y="405" width="225" height="142" rx="12" fill="#182b40" stroke="#72b7fa" stroke-width="2"/>
+<text x="707.5" y="436" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#72b7fa">Agent VM 1</text>
+<text x="707.5" y="466" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#f1f5f9">Task + tools</text>
+<text x="707.5" y="490" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Optional Docker</text>
+<text x="707.5" y="519" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#75d9ae">Private guest kernel</text>
+<polyline points="707,375 707,405" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="840" y="405" width="225" height="142" rx="12" fill="#182b40" stroke="#72b7fa" stroke-width="2"/>
+<text x="952.5" y="436" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#72b7fa">Agent VM 2</text>
+<text x="952.5" y="466" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#f1f5f9">Task + tools</text>
+<text x="952.5" y="490" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Optional Docker</text>
+<text x="952.5" y="519" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#75d9ae">Private guest kernel</text>
+<polyline points="952,375 952,405" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="830,375 830,577" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="595" y="577" width="470" height="106" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="830.0" y="612.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Persistent SEP service VM</text>
+<text x="830.0" y="636.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">ZAP / HTTP2ZAP / state</text>
+<text x="830.0" y="660.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Protected engagement context</text>
+<polyline points="830,683 830,711" fill="none" stroke="#b9c8db" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="595" y="711" width="470" height="87" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="830.0" y="749.12" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Durable engagement evidence</text>
+<text x="830.0" y="772.12" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#f1f5f9">Independent of disposable agents</text>
+<rect x="35" y="846" width="1050" height="66" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="560.0" y="873.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">KVM / QEMU / libvirt execution infrastructure</text>
+<text x="560.0" y="897.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Agent and service VMs are siblings; no nested virtualization required</text>
+<text x="560" y="944" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#b9c8db">Dashed outlines: engagement policy boundaries, not nested VMs.</text>
+<text x="560" y="970" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Logical paths only. Host management is not exposed to agent guests.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 846" role="img" aria-labelledby="title desc">
+<title id="title">Four independent physical SEP+* clusters and dedicated client option</title>
+<desc id="desc">Separate Thailand R&amp;D, Ottawa Canadian, Virginia US and Bern European service clusters. An optional fifth type is a physically exclusive single-client deployment. No shared inference or evidence path.</desc>
+<rect width="1120" height="846" rx="16" fill="#0c1523"/>
+<text x="560" y="42" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#e6edf6">Four independent physical clusters</text>
+<text x="560" y="72" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#b4c8dc">Black Bag Security | regional deployment roadmap, Q2 to Q3 2027</text>
+<rect x="32" y="104" width="512" height="218" rx="9" fill="#101e2e" stroke="#52769b" stroke-width="1.5"/>
+<text x="288" y="137" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#e6edf6">TH | Research laboratory</text>
+<text x="288" y="165" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#e6edf6">Thailand</text>
+<text x="288" y="193" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#b4c8dc">Internal, non-destructive R&amp;D</text>
+<rect x="50" y="210" width="476" height="56" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.5"/>
+<text x="288" y="233" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">SEP + AOTP | OSMAP + mailstack</text>
+<text x="288" y="255" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#e6edf6">Local execution, inference, evidence and mail</text>
+<text x="288" y="299" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b4c8dc">10 Strix Halo / 25GbE RDMA target</text>
+<rect x="576" y="104" width="512" height="218" rx="9" fill="#101e2e" stroke="#5ca89a" stroke-width="1.5"/>
+<text x="832" y="137" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#e6edf6">CA | Canadian service</text>
+<text x="832" y="165" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#e6edf6">Ottawa, Ontario</text>
+<text x="832" y="193" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#b4c8dc">Canadian clients | priority rollout</text>
+<rect x="594" y="210" width="476" height="56" rx="9" fill="#17283d" stroke="#5ca89a" stroke-width="1.5"/>
+<text x="832" y="233" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">SEP + AOTP | OSMAP + mailstack</text>
+<text x="832" y="255" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#e6edf6">Local execution, inference, evidence and mail</text>
+<text x="832" y="299" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b4c8dc">Independent local physical cluster</text>
+<rect x="32" y="342" width="512" height="218" rx="9" fill="#101e2e" stroke="#5ca89a" stroke-width="1.5"/>
+<text x="288" y="375" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#e6edf6">US | United States service</text>
+<text x="288" y="403" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#e6edf6">Virginia, USA</text>
+<text x="288" y="431" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#b4c8dc">US clients | priority rollout</text>
+<rect x="50" y="448" width="476" height="56" rx="9" fill="#17283d" stroke="#5ca89a" stroke-width="1.5"/>
+<text x="288" y="471" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">SEP + AOTP | OSMAP + mailstack</text>
+<text x="288" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#e6edf6">Local execution, inference, evidence and mail</text>
+<text x="288" y="537" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b4c8dc">Existing GB300 reserved for US workloads</text>
+<rect x="576" y="342" width="512" height="218" rx="9" fill="#101e2e" stroke="#52769b" stroke-width="1.5"/>
+<text x="832" y="375" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#e6edf6">EU service | Swiss location</text>
+<text x="832" y="403" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#e6edf6">Bern, Switzerland</text>
+<text x="832" y="431" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#b4c8dc">European clients</text>
+<rect x="594" y="448" width="476" height="56" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.5"/>
+<text x="832" y="471" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">SEP + AOTP | OSMAP + mailstack</text>
+<text x="832" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#e6edf6">Local execution, inference, evidence and mail</text>
+<text x="832" y="537" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b4c8dc">Independent local physical cluster</text>
+<rect x="32" y="588" width="1056" height="174" rx="9" fill="#201c32" stroke="#9b86c4" stroke-width="1.5"/>
+<text x="560" y="620" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#e6edf6">Optional dedicated client cluster</text>
+<text x="560" y="648" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Exclusive physical infrastructure for one client, in the agreed jurisdiction</text>
+<rect x="50" y="665" width="332" height="65" rx="9" fill="#2b2542" stroke="#9b86c4" stroke-width="1.5"/>
+<text x="216" y="691" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">Compute + fabric</text>
+<text x="216" y="715" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#e6edf6">Exclusive inference nodes</text>
+<rect x="394" y="665" width="332" height="65" rx="9" fill="#2b2542" stroke="#9b86c4" stroke-width="1.5"/>
+<text x="560" y="691" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">Execution + evidence</text>
+<text x="560" y="715" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#e6edf6">Independent stores and keys</text>
+<rect x="738" y="665" width="332" height="65" rx="9" fill="#2b2542" stroke="#9b86c4" stroke-width="1.5"/>
+<text x="904" y="691" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">Communications</text>
+<text x="904" y="715" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#e6edf6">Dedicated service boundary</text>
+<text x="560" y="795" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#b4c8dc">Common reviewed software architecture, not shared runtime resources or client data</text>
+<text x="560" y="822" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#b4c8dc">No automatic cross-region or cross-client inference, evidence transfer or failover</text>
+</svg>
