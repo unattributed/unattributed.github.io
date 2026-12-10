@@ -2,9 +2,9 @@ name: CI - Script Tests and Validation
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 permissions:
   contents: read
@@ -15,42 +15,50 @@ jobs:
     defaults:
       run:
         shell: bash
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
 
     steps:
-    - name: ⬇️ Checkout repo
-      uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Checkout repository
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
 
-    - name: 🐍 Set up Python
-      uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
-      with:
-        python-version: "3.11"
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.11'
 
-    - name: 📦 Install Python dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install -r requirements.txt
+      - name: Install Python dependencies
+        run: |
+          set -euo pipefail
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip check
 
-    - name: 🧪 Run Pytest and capture logs
-      run: |
-        export PYTHONPATH=$PYTHONPATH:${{ github.workspace }}:${{ github.workspace }}/_scripts
-        mkdir -p _tmpbkup/logs/
-        pytest _tests/ --tb=short -v | tee _tmpbkup/logs/pytest.log
-        exit_code=${PIPESTATUS[0]}
-        echo "Pytest exited with code $exit_code"
-        exit $exit_code
+      - name: Run regression tests
+        run: |
+          set -euo pipefail
+          export PYTHONPATH="${GITHUB_WORKSPACE}:${GITHUB_WORKSPACE}/_scripts${PYTHONPATH:+:${PYTHONPATH}}"
+          python -B -m pytest _tests/ -p no:cacheprovider --tb=short -v | tee "$RUNNER_TEMP/pytest.log"
 
-    - name: 🚦 Validate script argument parsing
-      run: |
-        for f in _scripts/*.py; do
-          echo "▶️ Testing $f"
-          # Test dry-run flag (common to all scripts)
-          python3 "$f" --dry-run >/dev/null || echo "❌ $f failed basic execution"
-          # Test verbose flag (common to all scripts)
-          python3 "$f" --verbose >/dev/null || echo "❌ $f failed verbose flag"
-        done
+      - name: Validate read-only maintenance commands
+        run: |
+          set -euo pipefail
+          test ! -e _tmpbkup
+          for script in validate_and_fix_posts.py manage_archives.py; do
+            python -B "_scripts/$script" --help >/dev/null
+            python -B "_scripts/$script" --dry-run --verbose
+            python -B "_scripts/$script" --verbose
+          done
+          python -B _scripts/manage_archives.py --dry-run --fix
+          python -B _scripts/manage_archives.py --list-new
+          test ! -e _tmpbkup
+          git diff --exit-code HEAD
+          test -z "$(git status --porcelain --untracked-files=all)"
 
-    - name: 📤 Upload Pytest log artifact
-      uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-      with:
-        name: pytest-logs
-        path: _tmpbkup/logs/
+      - name: Upload Pytest log artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: pytest-logs
+          path: ${{ runner.temp }}/pytest.log
+          if-no-files-found: warn

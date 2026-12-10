@@ -1,127 +1,103 @@
-# _scripts/validate_and_fix_posts.py
+"""Validate posts without writing by default; apply explicit, reviewed repairs."""
 
-"""
-Validates and normalizes YAML front matter in _posts/*.md files to ensure
-consistent structure and formatting for Jekyll and GitHub Pages.
-
-Features:
-- Backups to _tmpbkup/_posts/
-- Normalizes YAML key order and format
-- Renames files to YYYY-MM-DD-title.md format
-- Falls back to file timestamp if front matter date missing
-"""
-
-import os
-import shutil
 import sys
+sys.dont_write_bytecode = True
+
 import re
+from datetime import date
 from pathlib import Path
-from datetime import datetime
+from types import SimpleNamespace
+
 from jekyll_utilities import (
-    get_standard_parser,
-    load_markdown_files_safe,
-    write_markdown_file,
-    ensure_directory,
+    Change, apply_plan, check_directory, get_standard_parser, parse_sanitized_yaml,
+    read_bytes, render_markdown, string_list,
 )
 
 POSTS_DIR = "_posts"
 BACKUP_DIR = "_tmpbkup/_posts"
 REQUIRED_KEYS = ["layout", "title", "date", "author", "categories", "tags"]
 
+
 def normalize_front_matter(post):
-    meta = post.metadata
-    fixed = {}
-
+    original = post.metadata
+    fixed = dict(original)
+    # Do not fabricate missing publication metadata or coerce arbitrary values.
     for key in REQUIRED_KEYS:
-        value = meta.get(key)
-
-        if key == "title" and isinstance(value, str):
-            fixed[key] = value.strip()
-
-        elif key in ["categories", "tags"]:
-            if isinstance(value, str):
-                value = [value]
-            elif not isinstance(value, list):
-                value = []
-            fixed[key] = [v.lower() for v in value]
-
-        elif value is not None:
-            fixed[key] = str(value).strip()
-        else:
-            fixed[key] = "" if key not in ["categories", "tags"] else []
-
+        if key not in original:
+            raise ValueError(f"Missing required metadata: {key}")
+    if not isinstance(original["title"], str) or not original["title"].strip():
+        raise ValueError("title must be a nonempty string")
+    fixed["title"] = original["title"].strip()
+    for key in ("categories", "tags"):
+        fixed[key] = [item.strip().lower() for item in string_list(original[key], key)]
     post.metadata = fixed
     return post
 
+
 def get_date_from_metadata_or_mtime(post, path):
-    try:
-        return datetime.strptime(post.metadata.get("date", ""), "%Y-%m-%d").strftime("%Y-%m-%d")
-    except Exception:
-        stat = os.stat(path)
-        return datetime.fromtimestamp(stat.st_mtime).strftime("%Y-%m-%d")
+    """Historical API name; deliberately never derives publication dates from mtime."""
+    value = str(post.metadata.get("date", ""))
+    if not re.match(r"^\d{4}-\d{2}-\d{2}(?:$|[ T])", value):
+        raise ValueError(f"Invalid publication date in {path}: {value!r}")
+    return date.fromisoformat(value[:10]).isoformat()
+
 
 def strip_existing_date_prefix(filename):
-    # Remove any date-like prefix: e.g. 2024-09-01-title.md or 20240601-title.md
-    return re.sub(r"^\d{4}[-]?\d{2}[-]?\d{2}-", "", filename)
+    return re.sub(r"^\d{4}-?\d{2}-?\d{2}-", "", filename)
 
-def backup_all_files(src_dir, dst_dir, verbose=False):
-    ensure_directory(dst_dir)
-    for fname in os.listdir(src_dir):
-        if fname.endswith(".md"):
-            src = os.path.join(src_dir, fname)
-            dst = os.path.join(dst_dir, fname)
-            shutil.copy2(src, dst)
-            if verbose:
-                print(f"[info] Backed up {fname} to {dst_dir}")
 
-def validate_and_fix_posts(dry_run=False, quiet=False, verbose=False):
-    if not os.path.exists(POSTS_DIR):
-        print(f"[error] Missing {POSTS_DIR}/ directory", file=sys.stderr)
-        sys.exit(1)
+def derive_new_filename(post, original_path):
+    return f"{get_date_from_metadata_or_mtime(post, original_path)}-{strip_existing_date_prefix(Path(original_path).name)}"
 
-    backup_all_files(POSTS_DIR, BACKUP_DIR, verbose=verbose)
 
-    for path, post in load_markdown_files_safe(POSTS_DIR):
-        original_path = path
-        original_name = os.path.basename(path)
+def validate_and_fix_posts(dry_run=True, quiet=False, verbose=False, rename=False):
+    directory = check_directory(POSTS_DIR)
+    changes = []
+    destinations = set()
+    for path in sorted(directory.glob("*.md")):
+        try:
+            original = read_bytes(path)
+            metadata, body = parse_sanitized_yaml(original.decode("utf-8"))
+            post = normalize_front_matter(SimpleNamespace(metadata=metadata, content=body))
+            suggested = path.with_name(derive_new_filename(post, path))
+            if suggested != path and not rename and not quiet:
+                print(f"[notice] filename retained: {path.name}; suggested: {suggested.name}")
+            target = suggested if rename else path
+            if target in destinations or (target != path and (target.exists() or target.is_symlink())):
+                raise ValueError(f"Filename collision: {target}")
+            destinations.add(target)
+            replacement = original if metadata == post.metadata else render_markdown(post.metadata, body).encode("utf-8")
+            if replacement != original or target != path:
+                changes.append(Change(path, target, original, replacement))
+            elif verbose and not quiet:
+                print(f"[ok] {path}")
+        except (ValueError, OSError, UnicodeError) as exc:
+            raise ValueError(f"{path}: {exc}") from exc
+    for item in changes:
+        if not quiet:
+            print(f"[{'dry-run' if dry_run else 'apply'}] {item.describe()}")
+    if not dry_run:
+        backup = apply_plan(changes, BACKUP_DIR)
+        if backup and not quiet:
+            print(f"[backup] {backup}")
+    if not quiet:
+        print(f"[summary] {len(changes)} planned changes; mode={'preview' if dry_run else 'apply'}")
+    return changes
 
-        post = normalize_front_matter(post)
-        post_date = get_date_from_metadata_or_mtime(post, path)
-
-        clean_name = strip_existing_date_prefix(original_name)
-        new_name = f"{post_date}-{clean_name}"
-        new_path = os.path.join(POSTS_DIR, new_name)
-
-        if original_name != new_name:
-            if dry_run:
-                print(f"[dry-run] would rename: {original_name} -> {new_name}")
-            else:
-                os.rename(original_path, new_path)
-                path = new_path
-                if not quiet:
-                    print(f"[rename] {original_name} -> {new_name}")
-
-        if dry_run:
-            if not quiet:
-                print(f"[✓] Would fix: {os.path.basename(path)}")
-        else:
-            write_markdown_file(path, post)
-            if verbose:
-                print(f"[✓] Fixed: {os.path.basename(path)}")
 
 def main():
-    parser = get_standard_parser("Validate and normalize front matter in _posts/*.md")
+    parser = get_standard_parser("Validate post front matter (read-only by default)")
+    parser.add_argument("--rename", action="store_true", help="Plan date-based filename changes; apply only with --apply")
     args = parser.parse_args()
-    validate_and_fix_posts(
-        dry_run=args.dry_run,
-        quiet=args.quiet,
-        verbose=args.verbose,
-    )
-    
-def derive_new_filename(post, original_path):
-    post_date = get_date_from_metadata_or_mtime(post, original_path)
-    clean_name = strip_existing_date_prefix(os.path.basename(original_path))
-    return f"{post_date}-{clean_name}"
+    if args.fix or args.list_new or args.search is not None:
+        parser.error("Archive and search options are not supported by this command")
+    try:
+        validate_and_fix_posts(dry_run=not args.apply, quiet=args.quiet, verbose=args.verbose, rename=args.rename)
+    except Exception as exc:
+        print(f"[error] {exc}", file=sys.stderr)
+        return 1
+    return 0
+
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
