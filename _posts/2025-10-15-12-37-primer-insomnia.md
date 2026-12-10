@@ -85,6 +85,7 @@ curl -H "Authorization: Bearer $KEY" https://api.vultr.com/v2/domains
 #### 2. Request Prototyping
 
 **Create Environment:**
+{% raw %}
 ```json
 {
   "vultr_base": "https://api.vultr.com/v2",
@@ -92,8 +93,10 @@ curl -H "Authorization: Bearer $KEY" https://api.vultr.com/v2/domains
   "domain": "example.com"
 }
 ```
+{% endraw %}
 
 **Build Request Collection:**
+{% raw %}
 ```
 Vultr DNS API/
 ├── 01 - List Domains [GET /domains]
@@ -102,6 +105,7 @@ Vultr DNS API/
 ├── 04 - Create Record [POST /domains/{{ domain }}/records]
 └── 05 - Delete Record [DELETE /domains/{{ domain }}/records/:id]
 ```
+{% endraw %}
 
 #### 3. Complex Payload Development
 
@@ -197,6 +201,7 @@ create_domain() {
 
 ### 1. Environment Templating for Multiple Providers
 
+{% raw %}
 ```json
 // Base Environment
 {
@@ -217,6 +222,7 @@ create_domain() {
   "api_key": "{{ $processEnv VULTR_API_KEY }}"
 }
 ```
+{% endraw %}
 
 ### 2. Request Chaining for Complex Workflows
 
