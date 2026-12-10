@@ -133,18 +133,18 @@ Based on the December 2026 Thai-market prices used for this project, converted t
 
 <div class="technical-table" role="region" aria-label="Estimated hardware acquisition costs in US dollars" tabindex="0" markdown="1">
 
-| Item | Four nodes (USD) | Ten nodes (USD) |
-| --- | ---: | ---: |
-| 128 GB Strix Halo systems | $12,990 | $32,476 |
-| 16-port 25GbE switch | $1,832 | $1,832 |
-| 25GbE NICs (refurbished/import allowance) | $319 | $797 |
-| SFP28 DAC cables | $141 | $351 |
-| **Estimated total** | **$15,282** | **$35,457** |
-| Installed memory | 512 GB | 1,280 GB |
+| Item | Unit price (USD) | Four nodes (USD) | Ten nodes (USD) |
+| --- | ---: | ---: | ---: |
+| 128 GB Strix Halo system | $3,247.62 | $12,990.46 | $32,476.16 |
+| 16-port 25GbE switch | $1,832.25 | $1,832.25 | $1,832.25 |
+| 25GbE NIC (refurbished/import allowance) | $79.71 | $318.86 | $797.14 |
+| SFP28 DAC cable | $35.13 | $140.53 | $351.33 |
+| **Estimated total** | | **$15,282.10** | **$35,456.88** |
+| Installed memory | | 512 GB | 1,280 GB |
 
 </div>
 
-Individual figures are rounded; totals are calculated from the original unrounded estimates. If the NIC allowance increases from approximately $80 to $298 per node, the ten-node budget rises to roughly $37,642. The estimates exclude additional storage, management networking, spares, cooling, UPS equipment, freight, applicable taxes, engineering time and ongoing operating costs. The original price references are [Minisforum Thailand][thai-minisforum] and the [Thai ASUS listing][thai-asus].
+Each Strix Halo system costs approximately $3,247.62. The four-node configuration requires four systems, four NICs and four DAC cables; the ten-node configuration requires ten of each. Both configurations use the same 16-port switch. Extended costs are calculated from the unrounded currency conversions, with the displayed totals reconciled to the cent. If the NIC allowance increases from approximately $80 to $298 per node, the ten-node budget rises to roughly $37,642. The estimates exclude additional storage, management networking, spares, cooling, UPS equipment, freight, applicable taxes, engineering time and ongoing operating costs. The original price references are [Minisforum Thailand][thai-minisforum] and the [Thai ASUS listing][thai-asus].
 
 At approximately $35,500, the proposed ten-node research cluster represents about 29% of the quoted cost of another GB300 workstation. The difference is around $87,400. More importantly for my purposes, I can buy one system, learn from it, and expand as the engineering work justifies the expense.
 
