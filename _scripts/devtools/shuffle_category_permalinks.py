@@ -1,49 +1,43 @@
 #!/usr/bin/env python3
-"""
-Corrupt permalinks in _category_pages/*.md by removing .html suffix.
+"""Generate a synthetic archive inventory with two broken permalinks."""
 
-This is a test utility to verify that _scripts/fix_category_pages.py detects and fixes bad permalinks.
-Backs up all original files to _tmpbkup/_category_pages/ before modifying.
-"""
+import sys
+sys.dont_write_bytecode = True
 
-import shutil
-from pathlib import Path
 import random
 
-CATEGORY_DIR = Path("_category_pages")
-BACKUP_DIR = Path("_tmpbkup/_category_pages")
-BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+from _fixture_support import create_fixture_tree, markdown, parser, post_metadata, report
 
-def corrupt_permalink_lines(text):
-    lines = text.splitlines()
-    modified_lines = []
-    changed = False
 
-    for line in lines:
-        if line.strip().startswith("permalink:") and line.strip().endswith(".html"):
-            if random.choice([True, False]):
-                corrupted = line.strip().replace(".html", "")
-                modified_lines.append(corrupted)
-                changed = True
-                continue
-        modified_lines.append(line)
+def main():
+    args = parser(__doc__).parse_args()
+    categories = ["fixture-ai", "fixture-security", "fixture-tooling"]
+    broken = set(random.Random(args.seed).sample(categories, 2))
+    metadata = post_metadata()
+    metadata["categories"] = categories
+    files = {
+        "archives/_posts/2026-01-01-fixture.md": markdown(metadata, "Synthetic body.\n"),
+    }
+    for category in categories:
+        permalink = f"/{category}-archive"
+        if category not in broken:
+            permalink += ".html"
+        archive = {
+            "layout": "archive",
+            "title": f"{category} archive",
+            "permalink": permalink,
+            "category": category,
+            "custom": {"preserve": True},
+        }
+        files[f"archives/_category_pages/{category}-archive.md"] = markdown(
+            archive, "\nSynthetic archive body.\n"
+        )
+    root = create_fixture_tree(files)
+    report(root, args.seed, ("archives",))
+    for category in sorted(broken):
+        print(f"BROKEN_PERMALINK={category}")
+    return 0
 
-    return "\n".join(modified_lines) + "\n", changed
-
-def shuffle_permalinks():
-    modified = 0
-
-    for file in CATEGORY_DIR.glob("*.md"):
-        original_text = file.read_text(encoding="utf-8")
-        new_text, changed = corrupt_permalink_lines(original_text)
-
-        if changed:
-            shutil.copy(file, BACKUP_DIR / file.name)
-            file.write_text(new_text, encoding="utf-8")
-            print(f"[shuffled] {file.name}")
-            modified += 1
-
-    print(f"[done] Modified {modified} files in _category_pages/ and backed up to {BACKUP_DIR}/")
 
 if __name__ == "__main__":
-    shuffle_permalinks()
+    sys.exit(main())
