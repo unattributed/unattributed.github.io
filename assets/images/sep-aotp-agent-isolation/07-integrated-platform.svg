@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 798" role="img" aria-labelledby="title desc"><title id="title">Proposed integrated platform</title><desc id="desc">Execution, orchestration, evidence, inference and engagement-authorized communication are distinct domains.</desc><rect width="1120" height="798" rx="16" fill="#0c1523"/>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8da6c1"/></marker></defs>
+<text x="560" y="42" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" fill="#e6edf6">SEP + AOTP + OSMAP | proposed integrated architecture</text>
+<rect x="365" y="70" width="390" height="64" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.5"/>
+<text x="560.0" y="95.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">Human operator / reviewer</text>
+<text x="560.0" y="121.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Scope, review, engagement authority</text>
+<path d="M560 134 V152" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="335" y="152" width="450" height="76" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.5"/>
+<text x="560.0" y="183.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">AOTP orchestration</text>
+<text x="560.0" y="209.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">LC | LG | Deep Agents | Context Engine</text>
+<path d="M450 228 V250 H265 V268" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M670 228 V250 H855 V268" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="45" y="268" width="440" height="70" rx="9" fill="#173343" stroke="#58a1bc" stroke-width="1.5"/>
+<text x="265.0" y="296.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">SEP engagement authority and broker</text>
+<text x="265.0" y="322.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Operation identity | scoped interfaces</text>
+<rect x="635" y="268" width="440" height="70" rx="9" fill="#173343" stroke="#58a1bc" stroke-width="1.5"/>
+<text x="855.0" y="296.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">Authenticated inference gateway</text>
+<text x="855.0" y="322.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Model API | quotas | context separation</text>
+<path d="M265 338 V360" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M855 338 V360" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="45" y="360" width="440" height="87" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.5"/>
+<text x="265.0" y="383.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">Engagement-specific KVM guests</text>
+<text x="265.0" y="409.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Individual agent VMs / Docker</text>
+<text x="265.0" y="435.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Approved execution services</text>
+<rect x="635" y="360" width="440" height="87" rx="9" fill="#12382f" stroke="#56cbb5" stroke-width="1.5"/>
+<text x="855.0" y="383.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">10 × 128 GB Strix Halo</text>
+<text x="855.0" y="409.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">25GbE RDMA-capable fabric</text>
+<text x="855.0" y="435.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">vLLM / ROCm</text>
+<path d="M265 447 V469" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="45" y="469" width="440" height="68" rx="9" fill="#173343" stroke="#58a1bc" stroke-width="1.5"/>
+<text x="265.0" y="496.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">Persistent SEP evidence record</text>
+<text x="265.0" y="522.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Review, retention, remediation, reporting</text>
+<path d="M485 503 H560 V571" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="300" y="571" width="520" height="68" rx="9" fill="#352b43" stroke="#a394c7" stroke-width="1.5"/>
+<text x="560.0" y="598.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">SEP agentic correspondence</text>
+<text x="560.0" y="624.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Engagement PGP identity / stakeholder lists</text>
+<path d="M560 639 V659" fill="none" stroke="#8da6c1" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="300" y="659" width="520" height="84" rx="9" fill="#352b43" stroke="#a394c7" stroke-width="1.5"/>
+<text x="560.0" y="681.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#e6edf6">OSMAP + openbsd-mailstack</text>
+<text x="560.0" y="707.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">Protected webmail / Postfix / Dovecot</text>
+<text x="560.0" y="733.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#e6edf6">or designated program reporting portal</text>
+<text x="560" y="774" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#a5b7cc">Scoped signing and submission; no mail authority from inference workers</text>
+</svg>

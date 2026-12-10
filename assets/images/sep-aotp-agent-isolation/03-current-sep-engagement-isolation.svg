@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660" role="img" aria-labelledby="title desc">
+<title id="title">SEP today: engagement-level isolation</title><desc id="desc">Two SEP engagement KVM guests each contain separate services, tools, proxy and data. A shared Debian hypervisor hosts them.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#b9c8db"/></marker></defs>
+<rect x="0" y="0" width="1000" height="660" rx="16" fill="#0e1726" stroke="#0e1726" stroke-width="0"/>
+<text x="500.0" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#f1f5f9">SEP today: engagement-level isolation</text>
+<rect x="30" y="65" width="940" height="548" rx="12" fill="#101c2d" stroke="#53677f" stroke-width="1.5"/>
+<text x="500" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#b9c8db">DEBIAN EXECUTION HOST</text>
+<rect x="55" y="113" width="430" height="372" rx="12" fill="#142638" stroke="#72b7fa" stroke-width="2"/>
+<text x="270" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="23" font-weight="700" fill="#72b7fa">Engagement A</text>
+<text x="270" y="167" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Dedicated KVM guest</text>
+<rect x="70" y="185" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="270.0" y="212.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">SEP services and state</text>
+<rect x="70" y="240" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="270.0" y="267.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Docker workloads</text>
+<rect x="70" y="295" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="270.0" y="322.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">OWASP ZAP / HTTP2ZAP</text>
+<rect x="70" y="350" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="270.0" y="377.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Independent guest kernel</text>
+<rect x="70" y="410" width="400" height="54" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="270.0" y="443.12" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Dedicated engagement storage</text>
+<rect x="515" y="113" width="430" height="372" rx="12" fill="#142638" stroke="#72b7fa" stroke-width="2"/>
+<text x="730" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="23" font-weight="700" fill="#72b7fa">Engagement B</text>
+<text x="730" y="167" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Dedicated KVM guest</text>
+<rect x="530" y="185" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="730.0" y="212.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">SEP services and state</text>
+<rect x="530" y="240" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="730.0" y="267.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Docker workloads</text>
+<rect x="530" y="295" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="730.0" y="322.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">OWASP ZAP / HTTP2ZAP</text>
+<rect x="530" y="350" width="400" height="43" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="730.0" y="377.62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Independent guest kernel</text>
+<rect x="530" y="410" width="400" height="54" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="730.0" y="443.12" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Dedicated engagement storage</text>
+<rect x="55" y="505" width="890" height="50" rx="12" fill="#152238" stroke="#75d9ae" stroke-width="1.5"/>
+<text x="500.0" y="536.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">KVM / QEMU / libvirt</text>
+<rect x="55" y="565" width="890" height="31" rx="12" fill="#152238" stroke="#53677f" stroke-width="1.5"/>
+<text x="500.0" y="586.28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">Debian host and hardware</text>
+<text x="500" y="639" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#b9c8db">Current generalized pattern; no customer identifiers or network details.</text>
+</svg>

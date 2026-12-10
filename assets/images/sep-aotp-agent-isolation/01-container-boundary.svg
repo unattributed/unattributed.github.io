@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550" role="img" aria-labelledby="title desc">
+<title id="title">Conventional Linux container isolation</title><desc id="desc">Three container workloads use a common Docker Engine and Linux kernel on a host.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#b9c8db"/></marker></defs>
+<rect x="0" y="0" width="1000" height="550" rx="16" fill="#0e1726" stroke="#0e1726" stroke-width="0"/>
+<text x="500.0" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#f1f5f9">Conventional Linux container isolation</text>
+<rect x="30" y="65" width="940" height="435" rx="12" fill="#101c2d" stroke="#53677f" stroke-width="1.5"/>
+<text x="500" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#b9c8db">PHYSICAL HOST</text>
+<rect x="55" y="120" width="280" height="110" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="195.0" y="169.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">AI agent</text>
+<text x="195.0" y="193.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Container</text>
+<rect x="360" y="120" width="280" height="110" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="500.0" y="169.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Application</text>
+<text x="500.0" y="193.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Container</text>
+<rect x="665" y="120" width="280" height="110" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="805.0" y="169.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Database</text>
+<text x="805.0" y="193.46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="400" fill="#f1f5f9">Container</text>
+<rect x="55" y="250" width="890" height="61" rx="12" fill="#152238" stroke="#72b7fa" stroke-width="1.5"/>
+<text x="500.0" y="286.96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Docker Engine</text>
+<rect x="55" y="330" width="890" height="72" rx="12" fill="#302333" stroke="#ff9b9b" stroke-width="1.5"/>
+<text x="500.0" y="360.3" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Shared Linux kernel</text>
+<text x="500.0" y="385.3" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="400" fill="#f1f5f9">Common kernel trust dependency</text>
+<rect x="55" y="420" width="890" height="55" rx="12" fill="#152238" stroke="#53677f" stroke-width="1.5"/>
+<text x="500.0" y="453.96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">Physical hardware</text>
+<text x="500" y="530" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#b9c8db">Namespaces and cgroups separate workloads; the kernel is shared.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 890" role="img" aria-labelledby="title desc"><title id="title">AOTP agentic workflow and contextual engine</title><desc id="desc">LangGraph state, engagement-selected context engine, Deep Agents, LangChain and vLLM, with deterministic AOTP validation and SEP evidence. Human review remains separate.</desc><rect width="1120" height="890" rx="16" fill="#0c1523"/><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#a5b7cc"/></marker></defs>
+<text x="560" y="39" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#e6edf6">AOTP | Agentic workflow and contextual engine</text>
+<rect x="275" y="61" width="570" height="76" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.6"/>
+<text x="560.0" y="89" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">SEP engagement + accountable operator</text>
+<text x="560.0" y="115" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Engagement type, scope, objectives and review</text>
+<path d="M560 137 V160" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="40" y="160" width="1040" height="78" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.6"/>
+<text x="560.0" y="188" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">LangGraph | durable campaign lifecycle</text>
+<text x="560.0" y="214" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">StateGraph • checkpoints • transition routing • review interruptions</text>
+<path d="M300 238 V267" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M820 238 V267" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="40" y="267" width="500" height="111" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.6"/>
+<text x="290.0" y="295" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">Campaign Context Engine</text>
+<text x="290.0" y="321" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Selected domain engine and methodology</text>
+<text x="290.0" y="345" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Versioned facts, evidence and domain coverage</text>
+<rect x="580" y="267" width="500" height="111" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.6"/>
+<text x="830.0" y="295" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">LangChain Deep Agents</text>
+<text x="830.0" y="321" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Supervisor • planning • specialist delegation</text>
+<text x="830.0" y="345" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Bounded contexts and advisory results</text>
+<path d="M540 322 H580" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M830 378 V402" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="580" y="402" width="500" height="77" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.6"/>
+<text x="830.0" y="430" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">LangChain | typed model integration</text>
+<text x="830.0" y="456" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Model requests, structured proposals, provenance</text>
+<path d="M818 479 V503" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="580" y="503" width="500" height="77" rx="9" fill="#12382f" stroke="#56cbb5" stroke-width="1.6"/>
+<text x="830.0" y="531" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">vLLM | sole inference engine</text>
+<text x="830.0" y="557" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Regional or dedicated local model serving</text>
+<path d="M580 440 H540" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="40" y="402" width="500" height="111" rx="9" fill="#173343" stroke="#58a1bc" stroke-width="1.6"/>
+<text x="290.0" y="430" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">Deterministic AOTP domain layer</text>
+<text x="290.0" y="456" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Policy and semantic validation</text>
+<text x="290.0" y="480" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Accepted / rejected / review required</text>
+<path d="M290 513 V548" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="40" y="548" width="500" height="101" rx="9" fill="#173343" stroke="#58a1bc" stroke-width="1.6"/>
+<text x="290.0" y="576" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">SEP execution and evidence</text>
+<text x="290.0" y="602" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Scoped operations and durable identity</text>
+<text x="290.0" y="626" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Verified artifacts and reconciled outcomes</text>
+<path d="M40 599 H20 V322 H40" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M290 649 V678" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="40" y="678" width="1040" height="83" rx="9" fill="#17283d" stroke="#52769b" stroke-width="1.6"/>
+<text x="560.0" y="706" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">LangGraph checkpoint + contextual record</text>
+<text x="560.0" y="732" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Observed outcome, analytical disposition, next state or review interruption</text>
+<path d="M842 503 V479" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M560 761 V785" fill="none" stroke="#a5b7cc" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="275" y="785" width="570" height="75" rx="9" fill="#352b43" stroke="#a394c7" stroke-width="1.6"/>
+<text x="560.0" y="813" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#e6edf6">Review and SEP correspondence</text>
+<text x="560.0" y="839" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#e6edf6">Signed reports, VDP notices and stakeholder updates</text>
+<text x="560" y="881" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#a5b7cc">Logical reference architecture | vLLM migration and SEP integration subject to qualification</text>
+</svg>

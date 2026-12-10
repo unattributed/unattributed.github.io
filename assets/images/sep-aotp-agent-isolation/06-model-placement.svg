@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 566" role="img" aria-labelledby="title desc"><title id="title">Candidate model placement modes</title><desc id="desc">Ten-node cluster can be allocated to distributed models and independent services subject to qualification.</desc><rect width="1120" height="566" rx="16" fill="#0c1523"/>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8da6c1"/></marker></defs>
+<text x="560" y="42" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#e6edf6">Ten-node placement modes | proposed</text>
+<text x="55" y="95" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#e6edf6">Maximum model capacity</text>
+<rect x="55" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="102.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">01</text>
+<rect x="157" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="204.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">02</text>
+<rect x="259" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="306.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">03</text>
+<rect x="361" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="408.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">04</text>
+<rect x="463" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="510.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">05</text>
+<rect x="565" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="612.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">06</text>
+<rect x="667" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="714.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">07</text>
+<rect x="769" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="816.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">08</text>
+<rect x="871" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="918.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">09</text>
+<rect x="973" y="108" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="1020.0" y="137.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">10</text>
+<text x="55" y="207" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#e6edf6">Large model + two specialists</text>
+<rect x="55" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="102.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">01</text>
+<rect x="157" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="204.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">02</text>
+<rect x="259" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="306.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">03</text>
+<rect x="361" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="408.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">04</text>
+<rect x="463" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="510.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">05</text>
+<rect x="565" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="612.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">06</text>
+<rect x="667" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="714.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">07</text>
+<rect x="769" y="220" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="816.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">08</text>
+<rect x="871" y="220" width="94" height="46" rx="9" fill="#225f50" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="918.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">09</text>
+<rect x="973" y="220" width="94" height="46" rx="9" fill="#654e87" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="1020.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">10</text>
+<text x="55" y="319" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#e6edf6">Two distributed models + two specialists</text>
+<rect x="55" y="332" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="102.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">01</text>
+<rect x="157" y="332" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="204.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">02</text>
+<rect x="259" y="332" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="306.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">03</text>
+<rect x="361" y="332" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="408.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">04</text>
+<rect x="463" y="332" width="94" height="46" rx="9" fill="#225f50" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="510.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">05</text>
+<rect x="565" y="332" width="94" height="46" rx="9" fill="#225f50" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="612.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">06</text>
+<rect x="667" y="332" width="94" height="46" rx="9" fill="#225f50" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="714.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">07</text>
+<rect x="769" y="332" width="94" height="46" rx="9" fill="#225f50" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="816.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">08</text>
+<rect x="871" y="332" width="94" height="46" rx="9" fill="#654e87" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="918.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">09</text>
+<rect x="973" y="332" width="94" height="46" rx="9" fill="#77552c" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="1020.0" y="361.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">10</text>
+<text x="55" y="431" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#e6edf6">Independent replicas / specialist services</text>
+<rect x="55" y="444" width="94" height="46" rx="9" fill="#185679" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="102.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">01</text>
+<rect x="157" y="444" width="94" height="46" rx="9" fill="#225f50" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="204.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">02</text>
+<rect x="259" y="444" width="94" height="46" rx="9" fill="#654e87" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="306.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">03</text>
+<rect x="361" y="444" width="94" height="46" rx="9" fill="#77552c" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="408.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">04</text>
+<rect x="463" y="444" width="94" height="46" rx="9" fill="#34516c" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="510.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">05</text>
+<rect x="565" y="444" width="94" height="46" rx="9" fill="#5d4a46" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="612.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">06</text>
+<rect x="667" y="444" width="94" height="46" rx="9" fill="#3c6465" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="714.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">07</text>
+<rect x="769" y="444" width="94" height="46" rx="9" fill="#5a5072" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="816.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">08</text>
+<rect x="871" y="444" width="94" height="46" rx="9" fill="#3b5275" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="918.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">09</text>
+<rect x="973" y="444" width="94" height="46" rx="9" fill="#64632f" stroke="#86a5bb" stroke-width="1.5"/>
+<text x="1020.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#e6edf6">10</text>
+<text x="560" y="540" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#a5b7cc">Each cell = one physical 128 GB node | actual supported ranks depend on model/runtime</text>
+</svg>

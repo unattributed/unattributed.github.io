@@ -1,0 +1,144 @@
+/* Article-specific technical layout. Other posts retain the original theme. */
+body:has(.sep-aotp-technical) {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1100px;
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+}
+
+body:has(.sep-aotp-technical) main,
+body:has(.sep-aotp-technical) article.post,
+body:has(.sep-aotp-technical) .post-content {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+body:has(.sep-aotp-technical) article.post > h1,
+body:has(.sep-aotp-technical) article.post > .meta,
+.sep-aotp-technical > :is(p, h2, h3, h4, h5, ul, ol, blockquote, pre, dl) {
+  max-width: 80ch;
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+.sep-aotp-technical {
+  width: 100%;
+  min-width: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+/* Scroll the table, not the whole document, at narrow viewport widths. */
+.sep-aotp-technical .technical-table {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.75rem auto;
+  box-sizing: border-box;
+  scrollbar-color: #a3a3a3 #1c1c1c;
+}
+
+.sep-aotp-technical .technical-table:focus-visible,
+.sep-aotp-technical figure a:focus-visible {
+  outline: 2px solid #ffff66;
+  outline-offset: 3px;
+}
+
+.sep-aotp-technical table {
+  display: table;
+  width: 100%;
+  min-width: 36rem;
+  margin: 0;
+  table-layout: auto;
+  border-collapse: collapse;
+  border-spacing: 0;
+  border: 1px solid #a3a3a3;
+  color: #f5f5f5;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.sep-aotp-technical .technical-table--wide table {
+  min-width: 52rem;
+}
+
+.sep-aotp-technical table :is(th, td) {
+  border: 1px solid #a3a3a3;
+  padding: 0.7rem 0.85rem;
+  vertical-align: top;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+.sep-aotp-technical table th {
+  background: #282828;
+  font-weight: 650;
+  color: #fff;
+}
+
+.sep-aotp-technical table tbody tr:nth-child(odd) td {
+  background: #101010;
+}
+
+.sep-aotp-technical table tbody tr:nth-child(even) td {
+  background: #1a1a1a;
+}
+
+/* Preserve Kramdown's numeric column alignment, including the headers. */
+.sep-aotp-technical table :is(th, td)[style*="right"],
+.sep-aotp-technical table :is(th, td)[align="right"] {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.sep-aotp-technical table :is(th, td)[style*="center"],
+.sep-aotp-technical table :is(th, td)[align="center"] {
+  text-align: center;
+}
+
+/* All diagrams share one displayed width. Height follows the SVG viewBox. */
+.sep-aotp-technical figure {
+  display: block;
+  width: 100%;
+  max-width: 60rem;
+  margin: 2rem auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.sep-aotp-technical figure a {
+  display: block;
+  width: 100%;
+}
+
+.sep-aotp-technical figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+  margin: 0;
+  object-fit: contain;
+  box-sizing: border-box;
+}
+
+.sep-aotp-technical figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #d4d4d4;
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .sep-aotp-technical table :is(th, td) {
+    padding: 0.55rem 0.65rem;
+  }
+
+  .sep-aotp-technical figure {
+    margin-block: 1.5rem;
+  }
+}
