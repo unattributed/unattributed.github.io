@@ -37,4 +37,15 @@ Each explicit apply operation backs up changed or deleted existing files into a 
 PYTHONPATH="$PWD:$PWD/_scripts" python -B -m pytest _tests/ -p no:cacheprovider -v
 ```
 
-The CI workflow runs regression tests and read-only checks, fails on command errors, and checks that no backup directory or repository changes were produced. The `devtools/` scripts are destructive test utilities, not routine maintenance commands; do not execute them against published content.
+The CI workflow runs regression tests and read-only checks, fails on command errors, and checks that no backup directory or repository changes were produced. The `devtools/` scripts are synthetic fixture generators, not production content maintenance commands.
+
+## Synthetic developer fixtures
+
+```bash
+python -B _scripts/devtools/shuffle_front_matter.py --seed 42
+python -B _scripts/devtools/shuffle_category_permalinks.py --seed 42
+```
+
+Each invocation creates a fresh private `unattributed-fixtures-*` directory under `/tmp`, prints `FIXTURE_ROOT` and the case directories, and never reads or writes the live post or archive collection. The seed controls deterministic fixture content. No input or output path arguments are accepted, and `TMPDIR` is deliberately ignored. Linux with a real `/tmp` directory is required. The generator does not remove its output on success.
+
+The front matter generator supplies four independent cases (`valid`, `normalizable`, `malformed`, `duplicate`). The archive generator supplies three synthetic archives, two with missing `.html` suffixes. Custom metadata and bodies are included to exercise preservation. Run the maintenance scripts by absolute path from inside the desired case directory; use `--apply` only inside that fixture when testing mutation. Invalid cases must fail without writes. Remove the printed fixture directory after testing, not a wildcard collection of directories. These tools are not a sandbox for arbitrary untrusted Python or simultaneous interference by the same operating-system user.
