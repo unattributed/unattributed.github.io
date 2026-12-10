@@ -236,6 +236,7 @@ select vuln, "Critical component vulnerability requiring immediate attention"
 
 ### Implementation Architecture
 
+{% raw %}
 ```python
 # ACME-specific LLM integration (based on IEEE S&P 2024)
 import transformers
@@ -281,11 +282,13 @@ class CodeQLAnalysisLLM:
         }}
         """
 ```
+{% endraw %}
 
 ### CI/CD Automation Generation
 
 **ACM CCS 2023 Methodology**:
 
+{% raw %}
 ```yaml
 # LLM-generated GitHub Actions workflow
 name: Automated Security Pipeline - ACME Critical-Widget
@@ -312,6 +315,7 @@ jobs:
           --codeql-results codeql-results.sarif \
           --output .github/workflows/security-gates.yml
 ```
+{% endraw %}
 
 ## Detailed Implementation Roadmap
 

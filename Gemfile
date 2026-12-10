@@ -9,3 +9,6 @@ gem "unattributed-theme", git: "https://github.com/unattributed/unattributed-the
 gem "jekyll-feed"
 gem "jekyll-seo-tag"
 gem "jekyll-sitemap"
+
+# Required explicitly for Ruby 3.4 compatibility
+gem "bigdecimal"
